@@ -46,6 +46,6 @@ const bookingSchema = new Schema<IBooking>(
   { timestamps: true }
 );
 
-bookingSchema.index({ bookingCode: 1 }, { unique: true });
+
 
 export const BookingModel = mongoose.models.Booking || mongoose.model<IBooking>('Booking', bookingSchema);

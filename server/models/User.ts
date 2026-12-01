@@ -23,6 +23,6 @@ const userSchema = new Schema<IUser>(
   { timestamps: true }
 );
 
-userSchema.index({ email: 1 }, { unique: true });
+
 
 export const UserModel = mongoose.models.User || mongoose.model<IUser>('User', userSchema);
