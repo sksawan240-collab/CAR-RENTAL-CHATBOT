@@ -1,0 +1,6 @@
+{
+  "name": "DriveNest Support",
+  "description": "AI-powered car rental customer support assistant with live fleet, booking, policy, and ticket management.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
